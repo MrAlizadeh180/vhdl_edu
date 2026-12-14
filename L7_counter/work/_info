@@ -9,6 +9,15 @@ z2
 !i10f 100
 cModel Technology
 dC:/modeltech64_2020.4/examples
+T_opt
+!s110 1797270821
+VIngMCGR<7JC03LzgHIfBR2
+04 10 3 work counter_tb sim 1
+=1-74867a6f199a-6b202d24-3a6-3064
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
 Ecounter_7seg
 Z0 w1797270627
 Z1 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
@@ -70,7 +79,7 @@ Z18 !s110 1797270720
 !i10b 1
 Z19 !s108 1797270720.000000
 Z20 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter_tb.vhd|
-!s107 C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter_tb.vhd|
+Z21 !s107 C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter_tb.vhd|
 !i113 0
 R12
 R13
@@ -91,7 +100,7 @@ R18
 !i10b 1
 R19
 R20
-Z21 !s107 C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter_tb.vhd|
+R21
 !i113 0
 R12
 R13
