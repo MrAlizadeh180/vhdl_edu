@@ -1,0 +1,106 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/modeltech64_2020.4/examples
+T_opt
+!s110 1797268929
+V=:nfCiV[Y5aK>1ZQ6^kFM3
+04 10 3 work counter_tb sim 1
+=1-74867a6f199a-6b2025c0-1a6-3030
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+Ecounter_7seg
+Z0 w1797268887
+Z1 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 1
+Z4 dC:/Users/zmco/Desktop/modelsim_vhd/l7_counter
+Z5 8C:\modeltech64_2020.4\examples\counter.vhd
+Z6 FC:\modeltech64_2020.4\examples\counter.vhd
+l0
+L5 1
+Vj5=aE:XgKdfR6EdL5gd=O1
+!s100 bl_=beN_ZOAjD3IHOd[3D3
+Z7 OL;C;2020.4;71
+32
+Z8 !s110 1797268896
+!i10b 1
+Z9 !s108 1797268895.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|C:\modeltech64_2020.4\examples\counter.vhd|
+Z11 !s107 C:\modeltech64_2020.4\examples\counter.vhd|
+!i113 0
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Abehavioral
+R1
+R2
+R3
+Z14 DEx4 work 12 counter_7seg 0 22 j5=aE:XgKdfR6EdL5gd=O1
+!i122 1
+l19
+L13 43
+VF`eR8@FkN^:g1?iMJMoKb0
+!s100 Z9;DcUZBzn=]HbFkR_J`m2
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 0
+R12
+R13
+Ecounter_tb
+Z15 w1797268691
+R2
+R3
+!i122 2
+R4
+Z16 8C:\modeltech64_2020.4\examples\counter_tb.vhd
+Z17 FC:\modeltech64_2020.4\examples\counter_tb.vhd
+l0
+L4 1
+VF>Y6@IKlk9^KCNMTPnZE63
+!s100 _7f46PeBZoOcJU[JPIU2>1
+R7
+32
+Z18 !s110 1797268904
+!i10b 1
+Z19 !s108 1797268903.000000
+Z20 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|C:\modeltech64_2020.4\examples\counter_tb.vhd|
+Z21 !s107 C:\modeltech64_2020.4\examples\counter_tb.vhd|
+!i113 0
+R12
+R13
+Asim
+R1
+R14
+R2
+R3
+DEx4 work 10 counter_tb 0 22 F>Y6@IKlk9^KCNMTPnZE63
+!i122 2
+l16
+L8 43
+V;l`m2EZ6DGOR9?nP`0X:Y1
+!s100 OVLzd6:nmnz;[mYOP_S=41
+R7
+32
+R18
+!i10b 1
+R19
+R20
+R21
+!i113 0
+R12
+R13
