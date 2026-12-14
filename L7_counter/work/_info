@@ -1,6 +1,7 @@
 m255
 K4
 z2
+!s11e vcom 2020.4 2020.10, Oct 13 2020
 13
 !s112 1.1
 !i10d 8192
@@ -8,3 +9,46 @@ z2
 !i10f 100
 cModel Technology
 dC:/modeltech64_2020.4/examples
+Ecounter_7seg
+Z0 w1797270627
+Z1 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 0
+Z4 dC:/Users/zmco/Desktop/modelsim_vhd/L7_counter
+Z5 8C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter.vhd
+Z6 FC:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter.vhd
+l0
+L5 1
+Vj5=aE:XgKdfR6EdL5gd=O1
+!s100 bl_=beN_ZOAjD3IHOd[3D3
+Z7 OL;C;2020.4;71
+32
+Z8 !s110 1797270633
+!i10b 1
+Z9 !s108 1797270632.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter.vhd|
+!s107 C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter.vhd|
+!i113 0
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Abehavioral
+R1
+R2
+R3
+DEx4 work 12 counter_7seg 0 22 j5=aE:XgKdfR6EdL5gd=O1
+!i122 0
+l19
+L13 43
+VF`eR8@FkN^:g1?iMJMoKb0
+!s100 Z9;DcUZBzn=]HbFkR_J`m2
+R7
+32
+R8
+!i10b 1
+R9
+R10
+Z13 !s107 C:\Users\zmco\Desktop\modelsim_vhd\L7_counter\counter.vhd|
+!i113 0
+R11
+R12
